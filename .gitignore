@@ -1,0 +1,47 @@
+# Environment variables / API keys
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Data files
+data/raw/
+data/processed/
+*.csv
+*.xlsx
+*.jsonl
+*.mp3
+*.wav
+*.m4a
+*.flac
+
+# Outputs
+outputs/
+transcriptions/
+corrected_transcriptions/
+
+# Models / checkpoints
+models/
+checkpoints/
+*.pt
+*.pth
+*.h5
+*.onnx
+
+# Logs
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
